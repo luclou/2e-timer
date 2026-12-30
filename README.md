@@ -2,7 +2,7 @@
 
 Temporizador visual: um disco vermelho que encolhe à medida que o tempo passa.
 
-**App:** https://luclou.github.io/2e-timer/
+**App:** https://timer.luclou.com
 
 Funciona no browser e pode ser instalado como app. Depois de instalado, foi
 feito para abrir também sem rede.
@@ -25,8 +25,8 @@ As preferências ficam guardadas no próprio browser. Não há contas.
 - **Safari no Mac:** Ficheiro → Adicionar ao Dock.
 - **iPhone / iPad:** Partilhar → Adicionar ao ecrã principal.
 
-Quem o instalou a partir do endereço antigo, `flow.luclou.com/2et`, deve
-apagá-lo e instalar a partir do endereço novo.
+Quem o instalou a partir de um endereço antigo (`flow.luclou.com/2et` ou
+`luclou.github.io/2e-timer`) deve apagá-lo e instalar a partir do atual.
 
 ## Desenvolver
 
@@ -54,6 +54,10 @@ funciona, mas não dá para o instalar.
 
 O GitHub Pages serve o ramo `main` a partir da raiz. Cada push publica o site,
 normalmente em poucos minutos.
+
+O domínio está no ficheiro `CNAME`, que não se pode apagar. No DNS é um registo
+`CNAME` de `timer` para `luclou.github.io`, sem proxy, para o GitHub conseguir
+renovar o certificado. O endereço `luclou.github.io/2e-timer` redireciona para lá.
 
 ## Origem
 
